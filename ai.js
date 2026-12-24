@@ -121,3 +121,74 @@ document.addEventListener("DOMContentLoaded", () => {
     console.log("HOPE AI Assistant Loaded!");
 
 });
+
+// HOPE AI Three Dot Settings Menu
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const menuBtn = document.getElementById("aiMenuBtn");
+    const settingsMenu = document.getElementById("aiSettingsMenu");
+
+    const newChatOption = document.getElementById("menuNewChat");
+    const clearChatOption = document.getElementById("menuClearChat");
+    const historyOption = document.getElementById("menuChatHistory");
+    const helpOption = document.getElementById("menuHelp");
+
+    const chatMessages = document.getElementById("chatMessages");
+    const existingNewChatBtn = document.getElementById("newChatBtn");
+
+    if (!menuBtn || !settingsMenu) return;
+
+    // Open and close menu
+    menuBtn.addEventListener("click", function (event) {
+        event.stopPropagation();
+        settingsMenu.classList.toggle("show");
+    });
+
+    // Close menu when clicking outside
+    document.addEventListener("click", function (event) {
+        if (!settingsMenu.contains(event.target) &&
+            !menuBtn.contains(event.target)) {
+            settingsMenu.classList.remove("show");
+        }
+    });
+
+    // Close with Escape key
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") {
+            settingsMenu.classList.remove("show");
+        }
+    });
+
+    // New Chat
+    newChatOption.addEventListener("click", function () {
+        settingsMenu.classList.remove("show");
+
+        if (existingNewChatBtn) {
+            existingNewChatBtn.click();
+        }
+    });
+
+    // Clear Chat
+    clearChatOption.addEventListener("click", function () {
+        settingsMenu.classList.remove("show");
+
+        if (chatMessages && confirm("Are you sure you want to clear this chat?")) {
+            chatMessages.innerHTML = "";
+        }
+    });
+
+    // Chat History - future feature
+    historyOption.addEventListener("click", function () {
+        settingsMenu.classList.remove("show");
+        alert("Chat History will be available soon!");
+    });
+
+    // Help and Support
+    helpOption.addEventListener("click", function () {
+        settingsMenu.classList.remove("show");
+        alert("Welcome to HOPE AI Help & Support!");
+    });
+
+});
+
