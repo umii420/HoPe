@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+
+    <title>Create Account | HOPE</title>
+
+    <link rel="stylesheet" href="signup.css">
+</head>
+
+<body>
+
+    <main class="signup-container">
+
+        <div class="signup-card">
+
+            <div class="logo">
+                <img src="hope-icon.png" alt="HOPE Logo">
+            </div>
+
+            <h1>Create Account</h1>
+
+            <p class="subtitle">
+                Join HOPE and become part of a connected world.
+            </p>
+
+            <form id="signupForm">
+
+                <div class="input-group">
+                    <label for="fullname">Full Name</label>
+                    <input
+                        type="text"
+                        id="fullname"
+                        placeholder="Enter your full name"
+                        required
+                    >
+                </div>
+
+                <div class="input-group">
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+                </div>
+
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Create a password"
+                        minlength="6"
+                        required
+                    >
+                </div>
+
+                <div class="input-group">
+                    <label for="confirmPassword">Confirm Password</label>
+                    <input
+                        type="password"
+                        id="confirmPassword"
+                        placeholder="Confirm your password"
+                        required
+                    >
+                </div>
+
+                <button type="submit" class="create-btn">
+                    Create Account
+                </button>
+
+            </form>
+
+            <div class="divider">
+                <span>OR</span>
+            </div>
+
+            <button type="button" id="googleSignup" class="google-btn">
+                Continue with Google
+            </button>
+
+            <p class="signin-text">
+                Already have an account?
+                <a href="index.html">Sign In</a>
+            </p>
+
+        </div>
+
+    </main>
+
+    <script src="signup.js"></script>
+
+</body>
+</html>
