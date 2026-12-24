@@ -432,3 +432,77 @@ body {
         font-size: 9px;
     }
 }
+
+/* HOPE AI Three Dot Settings Menu */
+
+.ai-menu-wrapper {
+    position: relative;
+    margin-left: auto;
+}
+
+.ai-menu-btn {
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 50%;
+    background: #f2f5fa;
+    color: #263449;
+    font-size: 27px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.2s ease;
+}
+
+.ai-menu-btn:hover {
+    background: #e5edff;
+}
+
+.ai-settings-menu {
+    display: none;
+    position: absolute;
+    top: 50px;
+    right: 0;
+    width: 210px;
+    padding: 8px;
+    background: #ffffff;
+    border: 1px solid #e8edf5;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(20, 40, 80, 0.15);
+    z-index: 1000;
+}
+
+.ai-settings-menu.show {
+    display: block;
+    animation: menuAppear 0.18s ease;
+}
+
+.ai-menu-item {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 9px;
+    background: transparent;
+    color: #263449;
+    text-align: left;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.ai-menu-item:hover {
+    background: #f0f5ff;
+    color: #2563eb;
+}
+
+@keyframes menuAppear {
+    from {
+        opacity: 0;
+        transform: translateY(-6px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
