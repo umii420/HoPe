@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+
+    <title>HOPE — My Profile</title>
+
+    <link rel="stylesheet" href="profile.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="profile-header">
+        <div class="brand">
+            <img src="hope-unity-icon.png" alt="HOPE Logo">
+            <h2>HOPE</h2>
+        </div>
+
+        <div class="header-actions">
+            <button id="settingsBtn" aria-label="Settings">
+                <i class="fa-solid fa-gear"></i>
+            </button>
+
+            <button id="moreBtn" aria-label="More options">
+                <i class="fa-solid fa-ellipsis"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Profile -->
+    <main class="profile-container">
+
+        <section class="profile-top">
+
+            <div class="profile-picture">
+                <img id="profileImage"
+                     src="https://placehold.co/150x150?text=Profile"
+                     alt="Profile Picture">
+
+                <button class="camera-btn" id="changePhoto">
+                    <i class="fa-solid fa-camera"></i>
+                </button>
+
+                <input type="file" id="photoInput" accept="image/*" hidden>
+            </div>
+
+            <h2 id="userName">Your Name</h2>
+            <p class="username" id="userHandle">@yourusername</p>
+
+            <p class="bio" id="userBio">
+                Welcome to HOPE 🌍
+                Connecting people, sharing ideas and creating opportunities.
+            </p>
+
+            <button class="edit-profile" id="editProfile">
+                <i class="fa-solid fa-pen"></i>
+                Edit Profile
+            </button>
+
+        </section>
+
+        <!-- Statistics -->
+        <section class="profile-stats">
+
+            <div class="stat">
+                <h3 id="postsCount">0</h3>
+                <p>Posts</p>
+            </div>
+
+            <div class="stat">
+                <h3 id="followersCount">0</h3>
+                <p>Followers</p>
+            </div>
+
+            <div class="stat">
+                <h3 id="followingCount">0</h3>
+                <p>Following</p>
+            </div>
+
+        </section>
+
+        <!-- Profile Menu -->
+        <section class="profile-menu">
+
+            <h3>My Account</h3>
+
+            <button class="menu-item" id="myPosts">
+                <i class="fa-solid fa-images"></i>
+                <span>My Posts</span>
+                <i class="fa-solid fa-chevron-right arrow"></i>
+            </button>
+
+            <button class="menu-item" id="savedPosts">
+                <i class="fa-solid fa-bookmark"></i>
+                <span>Saved Posts</span>
+                <i class="fa-solid fa-chevron-right arrow"></i>
+            </button>
+
+            <button class="menu-item" id="myActivity">
+                <i class="fa-solid fa-chart-line"></i>
+                <span>My Activity</span>
+                <i class="fa-solid fa-chevron-right arrow"></i>
+            </button>
+
+            <button class="menu-item" id="accountSettings">
+                <i class="fa-solid fa-user-gear"></i>
+                <span>Account Settings</span>
+                <i class="fa-solid fa-chevron-right arrow"></i>
+            </button>
+
+            <button class="menu-item" id="helpCenter">
+                <i class="fa-solid fa-circle-question"></i>
+                <span>Help & Support</span>
+                <i class="fa-solid fa-chevron-right arrow"></i>
+            </button>
+
+            <button class="menu-item logout" id="logoutBtn">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                <span>Logout</span>
+            </button>
+
+        </section>
+
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+
+        <a href="home.html">
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+        </a>
+
+        <a href="ai.html">
+            <i class="fa-solid fa-robot"></i>
+            <span>AI Assistant</span>
+        </a>
+
+        <a href="plus.html" class="plus-btn">
+            <i class="fa-solid fa-plus"></i>
+        </a>
+
+        <a href="shorts.html">
+            <i class="fa-solid fa-play"></i>
+            <span>Shorts</span>
+        </a>
+
+        <a href="profile.html" class="active">
+            <i class="fa-solid fa-user"></i>
+            <span>Profile</span>
+        </a>
+
+    </nav>
+
+    <script src="profile.js"></script>
+
+</body>
+</html>
