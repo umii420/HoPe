@@ -8,155 +8,485 @@
     <title>HOPE — My Profile</title>
 
     <link rel="stylesheet" href="profile.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 
 <body>
 
-    <!-- Header -->
-    <header class="profile-header">
-        <div class="brand">
-            <img src="hope-unity-icon.png" alt="HOPE Logo">
-            <h2>HOPE</h2>
-        </div>
+<!-- HEADER -->
+<header class="profile-header">
 
-        <div class="header-actions">
-            <button id="settingsBtn" aria-label="Settings">
-                <i class="fa-solid fa-gear"></i>
+    <div class="brand">
+        <img src="hope-unity-icon.png" alt="HOPE Logo">
+        <h2>HOPE</h2>
+    </div>
+
+    <div class="header-actions">
+        <button id="settingsBtn">
+            <i class="fa-solid fa-gear"></i>
+        </button>
+
+        <button id="moreBtn">
+            <i class="fa-solid fa-ellipsis"></i>
+        </button>
+    </div>
+
+</header>
+
+
+<main class="profile-container">
+
+    <!-- COVER PHOTO -->
+    <section class="cover-section">
+
+        <div class="cover-photo" id="coverPhoto">
+
+            <button id="changeCover">
+                <i class="fa-solid fa-camera"></i>
+                Edit Cover
             </button>
 
-            <button id="moreBtn" aria-label="More options">
-                <i class="fa-solid fa-ellipsis"></i>
-            </button>
+            <input type="file"
+                   id="coverInput"
+                   accept="image/*"
+                   hidden>
+
         </div>
-    </header>
 
-    <!-- Profile -->
-    <main class="profile-container">
+    </section>
 
-        <section class="profile-top">
 
-            <div class="profile-picture">
-                <img id="profileImage"
-                     src="https://placehold.co/150x150?text=Profile"
-                     alt="Profile Picture">
+    <!-- PROFILE INFORMATION -->
+    <section class="profile-top">
 
-                <button class="camera-btn" id="changePhoto">
-                    <i class="fa-solid fa-camera"></i>
-                </button>
+        <div class="profile-picture">
 
-                <input type="file" id="photoInput" accept="image/*" hidden>
-            </div>
+            <img id="profileImage"
+                 src="https://placehold.co/150x150?text=Profile"
+                 alt="Profile">
+
+            <button class="camera-btn" id="changePhoto">
+                <i class="fa-solid fa-camera"></i>
+            </button>
+
+            <input type="file"
+                   id="photoInput"
+                   accept="image/*"
+                   hidden>
+
+        </div>
+
+        <div class="name-row">
 
             <h2 id="userName">Your Name</h2>
-            <p class="username" id="userHandle">@yourusername</p>
 
-            <p class="bio" id="userBio">
-                Welcome to HOPE 🌍
-                Connecting people, sharing ideas and creating opportunities.
+            <span class="verified-badge"
+                  title="Verification status">
+                <i class="fa-solid fa-circle-check"></i>
+            </span>
+
+        </div>
+
+        <p class="username" id="userHandle">
+            @yourusername
+        </p>
+
+        <p class="bio" id="userBio">
+            Welcome to HOPE 🌍
+            Connecting people, sharing ideas and creating opportunities.
+        </p>
+
+        <div class="profile-location">
+            <span>
+                <i class="fa-solid fa-location-dot"></i>
+                <span id="userLocation">Add your location</span>
+            </span>
+
+            <span>
+                <i class="fa-solid fa-calendar"></i>
+                Joined HOPE
+            </span>
+        </div>
+
+        <button class="edit-profile" id="editProfile">
+            <i class="fa-solid fa-pen"></i>
+            Edit Profile
+        </button>
+
+        <button class="share-profile" id="shareProfile">
+            <i class="fa-solid fa-share-nodes"></i>
+            Share Profile
+        </button>
+
+    </section>
+
+
+    <!-- PROFILE STATS -->
+    <section class="profile-stats">
+
+        <div class="stat">
+            <h3 id="postsCount">0</h3>
+            <p>Posts</p>
+        </div>
+
+        <div class="stat">
+            <h3 id="followersCount">0</h3>
+            <p>Followers</p>
+        </div>
+
+        <div class="stat">
+            <h3 id="followingCount">0</h3>
+            <p>Following</p>
+        </div>
+
+    </section>
+
+
+    <!-- ACHIEVEMENTS -->
+    <section class="profile-card">
+
+        <div class="section-heading">
+            <h3>
+                <i class="fa-solid fa-trophy"></i>
+                Achievements
+            </h3>
+            <span>My Awards</span>
+        </div>
+
+        <div class="achievement-list">
+
+            <div class="achievement">
+                <i class="fa-solid fa-star"></i>
+                <p>New Member</p>
+            </div>
+
+            <div class="achievement">
+                <i class="fa-solid fa-users"></i>
+                <p>Community</p>
+            </div>
+
+            <div class="achievement">
+                <i class="fa-solid fa-heart"></i>
+                <p>Supporter</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="profile-card">
+
+        <div class="section-heading">
+            <h3>
+                <i class="fa-solid fa-user"></i>
+                About Me
+            </h3>
+
+            <button id="editAbout">
+                <i class="fa-solid fa-pen"></i>
+            </button>
+        </div>
+
+        <div class="about-details">
+
+            <p>
+                <i class="fa-solid fa-briefcase"></i>
+                <span id="profession">Add your profession</span>
             </p>
 
-            <button class="edit-profile" id="editProfile">
-                <i class="fa-solid fa-pen"></i>
-                Edit Profile
+            <p>
+                <i class="fa-solid fa-graduation-cap"></i>
+                <span id="education">Add your education</span>
+            </p>
+
+            <p>
+                <i class="fa-solid fa-location-dot"></i>
+                <span id="aboutLocation">Add your city</span>
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS -->
+    <section class="profile-card">
+
+        <div class="section-heading">
+            <h3>
+                <i class="fa-solid fa-lightbulb"></i>
+                My Skills
+            </h3>
+
+            <button id="editSkills">
+                <i class="fa-solid fa-plus"></i>
+                Add
+            </button>
+        </div>
+
+        <div class="skills-list" id="skillsList">
+
+            <span>Creativity</span>
+            <span>Communication</span>
+            <span>Learning</span>
+
+        </div>
+
+    </section>
+
+
+    <!-- SOCIAL LINKS -->
+    <section class="profile-card">
+
+        <div class="section-heading">
+            <h3>
+                <i class="fa-solid fa-link"></i>
+                Social Links
+            </h3>
+
+            <button id="editLinks">
+                <i class="fa-solid fa-plus"></i>
+                Add
+            </button>
+        </div>
+
+        <div class="social-links">
+
+            <a href="#" id="websiteLink">
+                <i class="fa-solid fa-globe"></i>
+                Website
+            </a>
+
+            <a href="#" id="instagramLink">
+                <i class="fa-brands fa-instagram"></i>
+                Instagram
+            </a>
+
+            <a href="#" id="linkedinLink">
+                <i class="fa-brands fa-linkedin"></i>
+                LinkedIn
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- MEDIA GALLERY -->
+    <section class="profile-card">
+
+        <div class="section-heading">
+            <h3>
+                <i class="fa-solid fa-photo-film"></i>
+                My Media
+            </h3>
+
+            <button id="viewMedia">View All</button>
+        </div>
+
+        <div class="media-tabs">
+
+            <button class="media-tab active" data-tab="posts">
+                <i class="fa-solid fa-border-all"></i>
+                Posts
             </button>
 
-        </section>
+            <button class="media-tab" data-tab="photos">
+                <i class="fa-solid fa-image"></i>
+                Photos
+            </button>
 
-        <!-- Statistics -->
-        <section class="profile-stats">
+            <button class="media-tab" data-tab="videos">
+                <i class="fa-solid fa-video"></i>
+                Videos
+            </button>
 
-            <div class="stat">
-                <h3 id="postsCount">0</h3>
-                <p>Posts</p>
-            </div>
+        </div>
 
-            <div class="stat">
-                <h3 id="followersCount">0</h3>
-                <p>Followers</p>
-            </div>
+        <div class="media-gallery" id="mediaGallery">
 
-            <div class="stat">
-                <h3 id="followingCount">0</h3>
-                <p>Following</p>
-            </div>
-
-        </section>
-
-        <!-- Profile Menu -->
-        <section class="profile-menu">
-
-            <h3>My Account</h3>
-
-            <button class="menu-item" id="myPosts">
+            <div class="empty-media">
                 <i class="fa-solid fa-images"></i>
-                <span>My Posts</span>
-                <i class="fa-solid fa-chevron-right arrow"></i>
-            </button>
+                <p>Your posts and media will appear here.</p>
+            </div>
 
-            <button class="menu-item" id="savedPosts">
-                <i class="fa-solid fa-bookmark"></i>
-                <span>Saved Posts</span>
-                <i class="fa-solid fa-chevron-right arrow"></i>
-            </button>
+        </div>
 
-            <button class="menu-item" id="myActivity">
+    </section>
+
+
+    <!-- JOB CENTER -->
+    <section class="profile-card">
+
+        <div class="section-heading">
+            <h3>
+                <i class="fa-solid fa-briefcase"></i>
+                My Career
+            </h3>
+        </div>
+
+        <button class="menu-item" id="myJobs">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <span>Find Jobs</span>
+            <i class="fa-solid fa-chevron-right arrow"></i>
+        </button>
+
+        <button class="menu-item" id="jobApplications">
+            <i class="fa-solid fa-file-lines"></i>
+            <span>My Applications</span>
+            <i class="fa-solid fa-chevron-right arrow"></i>
+        </button>
+
+        <button class="menu-item" id="savedJobs">
+            <i class="fa-solid fa-bookmark"></i>
+            <span>Saved Jobs</span>
+            <i class="fa-solid fa-chevron-right arrow"></i>
+        </button>
+
+    </section>
+
+
+    <!-- CREATOR DASHBOARD -->
+    <section class="profile-card">
+
+        <div class="section-heading">
+            <h3>
                 <i class="fa-solid fa-chart-line"></i>
-                <span>My Activity</span>
-                <i class="fa-solid fa-chevron-right arrow"></i>
-            </button>
+                Creator Dashboard
+            </h3>
+        </div>
 
-            <button class="menu-item" id="accountSettings">
-                <i class="fa-solid fa-user-gear"></i>
-                <span>Account Settings</span>
-                <i class="fa-solid fa-chevron-right arrow"></i>
-            </button>
+        <div class="dashboard-grid">
 
-            <button class="menu-item" id="helpCenter">
-                <i class="fa-solid fa-circle-question"></i>
-                <span>Help & Support</span>
-                <i class="fa-solid fa-chevron-right arrow"></i>
-            </button>
+            <div class="dashboard-item">
+                <i class="fa-solid fa-eye"></i>
+                <h3 id="totalViews">0</h3>
+                <p>Total Views</p>
+            </div>
 
-            <button class="menu-item logout" id="logoutBtn">
-                <i class="fa-solid fa-right-from-bracket"></i>
-                <span>Logout</span>
-            </button>
+            <div class="dashboard-item">
+                <i class="fa-solid fa-heart"></i>
+                <h3 id="totalLikes">0</h3>
+                <p>Total Likes</p>
+            </div>
 
-        </section>
+            <div class="dashboard-item">
+                <i class="fa-solid fa-coins"></i>
+                <h3 id="totalEarnings">0</h3>
+                <p>Earnings</p>
+            </div>
 
-    </main>
+        </div>
 
-    <!-- Bottom Navigation -->
-    <nav class="bottom-nav">
+        <p class="dashboard-note">
+            Creator monetization features will be available
+            when HOPE launches its earning program.
+        </p>
 
-        <a href="home.html">
-            <i class="fa-solid fa-house"></i>
-            <span>Home</span>
-        </a>
+    </section>
 
-        <a href="ai.html">
-            <i class="fa-solid fa-robot"></i>
-            <span>AI Assistant</span>
-        </a>
 
-        <a href="plus.html" class="plus-btn">
-            <i class="fa-solid fa-plus"></i>
-        </a>
+    <!-- PROFILE QR -->
+    <section class="profile-card qr-section">
 
-        <a href="shorts.html">
-            <i class="fa-solid fa-play"></i>
-            <span>Shorts</span>
-        </a>
+        <div>
+            <h3>
+                <i class="fa-solid fa-qrcode"></i>
+                My Profile QR
+            </h3>
 
-        <a href="profile.html" class="active">
-            <i class="fa-solid fa-user"></i>
-            <span>Profile</span>
-        </a>
+            <p>Share your HOPE profile with others.</p>
+        </div>
 
-    </nav>
+        <button id="generateQR">
+            Generate QR
+        </button>
 
-    <script src="profile.js"></script>
+        <div id="qrContainer"></div>
+
+    </section>
+
+
+    <!-- ACCOUNT MENU -->
+    <section class="profile-menu">
+
+        <h3>Account & Settings</h3>
+
+        <button class="menu-item" id="myPosts">
+            <i class="fa-solid fa-images"></i>
+            <span>My Posts</span>
+            <i class="fa-solid fa-chevron-right arrow"></i>
+        </button>
+
+        <button class="menu-item" id="savedPosts">
+            <i class="fa-solid fa-bookmark"></i>
+            <span>Saved Posts</span>
+            <i class="fa-solid fa-chevron-right arrow"></i>
+        </button>
+
+        <button class="menu-item" id="accountSettings">
+            <i class="fa-solid fa-user-gear"></i>
+            <span>Account Settings</span>
+            <i class="fa-solid fa-chevron-right arrow"></i>
+        </button>
+
+        <button class="menu-item" id="privacySettings">
+            <i class="fa-solid fa-shield-halved"></i>
+            <span>Privacy & Security</span>
+            <i class="fa-solid fa-chevron-right arrow"></i>
+        </button>
+
+        <button class="menu-item" id="helpCenter">
+            <i class="fa-solid fa-circle-question"></i>
+            <span>Help & Support</span>
+            <i class="fa-solid fa-chevron-right arrow"></i>
+        </button>
+
+        <button class="menu-item logout" id="logoutBtn">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            <span>Logout</span>
+        </button>
+
+    </section>
+
+</main>
+
+
+<!-- BOTTOM NAVIGATION -->
+<nav class="bottom-nav">
+
+    <a href="home.html">
+        <i class="fa-solid fa-house"></i>
+        <span>Home</span>
+    </a>
+
+    <a href="ai.html">
+        <i class="fa-solid fa-robot"></i>
+        <span>AI Assistant</span>
+    </a>
+
+    <a href="plus.html" class="plus-btn">
+        <i class="fa-solid fa-plus"></i>
+    </a>
+
+    <a href="shorts.html">
+        <i class="fa-solid fa-play"></i>
+        <span>Shorts</span>
+    </a>
+
+    <a href="profile.html" class="active">
+        <i class="fa-solid fa-user"></i>
+        <span>Profile</span>
+    </a>
+
+</nav>
+
+
+<script src="profile.js"></script>
 
 </body>
 </html>
